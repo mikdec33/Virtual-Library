@@ -1,0 +1,13 @@
+[package]
+name = "outline"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+image = "0.25.6"
+leptonica-sys = "0.4.9"
+tesseract-sys = "0.6.1"
+
+[[bin]]
+name = "outline"
+path = "main.rs"
